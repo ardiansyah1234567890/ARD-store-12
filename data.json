@@ -1,0 +1,30 @@
+[
+  {
+    "game": "Free Fire",
+    "title": "Akun Sultan Heroic",
+    "rank": "Heroic",
+    "level": 75,
+    "vault": 120,
+    "diamond": 500,
+    "price": 1500000,
+    "images": [
+      "https://i.ibb.co/album1/ff-heroic-1.jpg",
+      "https://i.ibb.co/album1/ff-heroic-2.jpg"
+    ],
+    "whatsapp": "081578960657"
+  },
+  {
+    "game": "Mobile Legend",
+    "title": "Akun Mythic Premium",
+    "rank": "Mythic",
+    "level": 70,
+    "vault": 100,
+    "diamond": 700,
+    "price": 2500000,
+    "images": [
+      "https://i.ibb.co/album2/ml-mythic-1.jpg",
+      "https://i.ibb.co/album2/ml-mythic-2.jpg"
+    ],
+    "whatsapp": "081578960657"
+  }
+]

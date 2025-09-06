@@ -1,0 +1,41 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f4f4;
+}
+
+nav {
+  background: #1976d2;
+  padding: 10px;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+nav select {
+  padding: 5px;
+  border-radius: 5px;
+}
+
+main {
+  padding: 20px;
+}
+
+.account {
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+  margin: 10px 0;
+  padding: 15px;
+}
+
+.account img {
+  max-width: 100%;
+  border-radius: 10px;
+}
+
+.error {
+  color: red;
+  text-align: center;
+}
